@@ -257,10 +257,5 @@ Medical interpretation and diagnosis must be performed by qualified healthcare p
 B.Tech in Computer Science and Engineering  
 Specialization: Artificial Intelligence and Machine Learning
 
-## 📄 License
 
-A license has not yet been specified for this project. Add an appropriate license file before distributing or permitting reuse of the source code.
 
----
-
-⭐ If you find this project useful for learning about deep learning and medical image classification, consider starring the repository on GitHub.
