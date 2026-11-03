@@ -250,12 +250,7 @@ The model has not been established as a clinically validated diagnostic system. 
 
 Medical interpretation and diagnosis must be performed by qualified healthcare professionals using appropriate clinical evidence.
 
-## 👨‍💻 Author
 
-**Debjit Das**
-
-B.Tech in Computer Science and Engineering  
-Specialization: Artificial Intelligence and Machine Learning
 
 
 
