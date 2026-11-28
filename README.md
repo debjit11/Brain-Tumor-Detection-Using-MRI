@@ -192,6 +192,7 @@ For a multiclass classification task, per-class metrics can help identify classe
 
 ### Step 6: Prediction on a Single Image
 
+
 The saved model weights can be loaded into the corresponding model architecture to predict the category of an MRI image.
 
 A typical inference workflow is:
